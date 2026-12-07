@@ -1,8 +1,5 @@
-# agentic-ai-sandbox-tests
-Hands-on demo of sandboxing for agentic AI
-
-
 # Agentic AI sandbox tests
+Hands-on demo of sandboxing for agentic AI
 
 This repository was made for a workshop at the CEU, University of Cambridge. *Practical use of AI agents for health data science*
 
