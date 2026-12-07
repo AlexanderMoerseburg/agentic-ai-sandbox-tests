@@ -7,7 +7,7 @@ If you found this by accident, you are very welcome.
 
 ## Handouts
 
-These handouts build on the [Trial Detective](https://github.com/camwolford/trial-detective) tutorial: they assume you have it cloned and working.
+These handouts build on the [Trial Detective](https://github.com/camwolford/trial-detective) tutorial by my colleague Campbell Wolford: they assume you have it cloned and working.
 
 - [GitHub Copilot in VS Code, macOS](copilot-macos.md)
 - [Claude Code desktop app, macOS](claude-code-macos.md)
