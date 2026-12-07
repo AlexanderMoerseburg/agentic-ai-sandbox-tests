@@ -19,7 +19,7 @@ These handouts build on the [Trial Detective](https://github.com/camwolford/tria
 - Provided as is, for teaching, with no warranty of any kind. Use at your own risk.
 - Tested status, December 2026: Copilot on macOS (3 Dec) and Claude Code on macOS (4 Dec); Claude Code on Linux run by a colleague (4 Dec); Claude Code on Windows not yet tested. Setup edits made on 7 Dec were not re-tested. These tools change fast, so steps, settings and menu names may go out of date.
 - A sandbox reduces risk but is not a guarantee. Run the tests to check that yours holds on your own machine.
-- Not affiliated with or endorsed by Anthropic, GitHub or Microsoft. Product names belong to their owners.
+- Not affiliated with or endorsed by Anthropic, GitHub, Microsoft or OpenAI. Product names belong to their owners.
 
 ## License
 
